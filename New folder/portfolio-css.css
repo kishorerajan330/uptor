@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: antiquewhite;
+}
+header {
+  display: flex;
+  border: 2px black solid;
+  background: white;
+  padding: 25px 45px 25px 45px;
+  justify-content: space-between;
+  align-items: center;
+  /*position: sticky;
+    top: 0;*/
+}
+header ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  font-size: medium;
+}
+header :hover {
+  color: gold;
+}
+
+.About {
+  text-align: center;
+  padding: 30px 40px;
+  color: rgb(219, 11, 11);
+}
+
+.About img {
+  width: 450px;
+  border-radius: 20%;
+  border: 5px solid var(--primary);
+}
+.about-me {
+  text-align: center;
+  padding: 30px;
+}
+
+.flex {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+.flex .skill {
+  border: 2px solid black;
+  background-color: white;
+  padding: 25px 45px;
+}
+.flex .skill:hover {
+  color: rgb(9, 145, 223);
+  background-color: rgb(12, 211, 91);
+}
+.grid-project {
+  display: grid;
+  gap: 40px;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.card {
+  background: white;
+  padding: 50px;
+  border-radius: 5px;
+  border: 2px solid black;
+}
+.card:hover {
+  border-color: gainsboro;
+}
+form {
+  max-width: 400px;
+  margin: auto;
+}
+input,
+text {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: var(--radius);
+  border: 2px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: var(--radius);
+}
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}

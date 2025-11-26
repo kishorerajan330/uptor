@@ -1,0 +1,166 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background-color: #f9f9f9;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 15px 5%;
+  overflow: hidden; /* clearfix for floats */
+}
+
+.logo {
+  float: left;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  float: right;
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #804c17;
+}
+
+/* Hero Section */
+.hero {
+  background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c")
+    no-repeat center/cover;
+  height: 90vh;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero h2 {
+  font-size: 40px;
+}
+
+.hero span {
+  color: #00bcd4;
+}
+
+.hero p {
+  margin: 10px 0 20px;
+  font-size: 18px;
+}
+
+.btn {
+  background-color: #00bcd4;
+  color: #fff;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #0192a3;
+}
+
+/* About Section */
+.about {
+  padding: 60px 10%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.about h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Projects Section */
+.projects {
+  padding: 60px 10%;
+  background-color: #f1f1f1;
+  text-align: center;
+}
+
+.projects h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* Project Cards */
+.project-card {
+  width: 45%;
+  display: inline-block;
+  vertical-align: top;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  padding: 20px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.project-card h3 {
+  margin-top: 15px;
+  color: #333;
+}
+
+.project-card p {
+  color: #555;
+  font-size: 15px;
+}
+
+/* Contact Section */
+.contact {
+  padding: 50px 10%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 15px;
+}
+
+.contact a {
+  color: #00bcd4;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+}
